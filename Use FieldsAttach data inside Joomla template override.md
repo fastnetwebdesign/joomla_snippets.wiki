@@ -25,7 +25,7 @@ $telephoneID = fieldattach::getValue($this->item->id, 14, false);
 <?php endif; ?>
 ```
 
-**If using regularly for a lot of FieldAttach fields, it might make sense to wrap it in a function**
+**Alternatively - If using regularly for a lot of FieldAttach fields, it might make sense to wrap it in a function**
 
 Makes it clearer what you're printing and puts the logic in one place
 
