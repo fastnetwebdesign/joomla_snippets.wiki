@@ -37,7 +37,7 @@ function printField($item, $fieldId, $className) {
 }
 ```
 
-Then let's output the above 'printf' div
+Then let's output the above 'printf(...)' div
 
 ```
 <?php
