@@ -9,10 +9,11 @@
 
 **Normal HTML**
 
-`<p class="team-name"><strong><?= $nameID ?></strong></p>`
+`<div class="tel">Dir: <?= $telephoneID ?></div>`
 
 **HTML - remove div if no FieldsAttach data**
 
 `<?php if ( $telephoneID != '' ) : ?>`
-   `<div class="team-tel">Dir: <?= $telephoneID ?></div>`
+
+   `<div class="tel">Dir: <?= $telephoneID ?></div>`
 `<?php endif; ?>`
