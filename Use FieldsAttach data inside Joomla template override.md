@@ -37,6 +37,8 @@ function printField($item, $fieldId, $className) {
 }
 ```
 
+Then let's output the <div class="%s">%s</div>
+
 ```
 <?php
 printField($this->item, 14, 'tel');
