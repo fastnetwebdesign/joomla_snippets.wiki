@@ -26,6 +26,7 @@ $telephoneID = fieldattach::getValue($this->item->id, 14, false);
 ```
 
 **If using regularly, it might make sense to wrap it in a function**
+
 Makes it clearer what you're printing and puts the logic in one place
 
 ```
