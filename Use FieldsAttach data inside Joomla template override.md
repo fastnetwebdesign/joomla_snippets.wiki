@@ -24,3 +24,20 @@ $telephoneID = fieldattach::getValue($this->item->id, 14, false);
    <div class="tel">Dir: <?= $telephoneID ?></div>
 <?php endif; ?>
 ```
+
+**If using regularly, it might make sense to wrap it in a function**
+
+```
+function printField($item, $fieldId, $className) {
+  $value = fieldattach::getValue($item->id, $fieldId, false);
+  if ( $value )
+    printf('<div class="%s">%s</div>', $className, $value);
+}
+```
+
+```
+<?php
+printField($this->item, 10, 'name');
+printField($this->item, 14, 'tel');
+?>
+```
