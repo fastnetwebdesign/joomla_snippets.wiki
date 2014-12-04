@@ -37,7 +37,6 @@ function printField($item, $fieldId, $className) {
 
 ```
 <?php
-printField($this->item, 10, 'name');
 printField($this->item, 14, 'tel');
 ?>
 ```
