@@ -5,6 +5,7 @@
 **Get FieldsAttach data**
 
 `$nameID = fieldattach::getValue($this->item->id, 10, false);`
+
 `$telephoneID = fieldattach::getValue($this->item->id, 14, false)`;
 
 **Normal HTML**
@@ -15,5 +16,6 @@
 
 `<?php if ( $telephoneID != '' ) : ?>`
 
-   `<div class="tel">Dir: <?= $telephoneID ?></div>`
+   `   <div class="tel">Dir: <?= $telephoneID ?></div>`
+
 `<?php endif; ?>`
