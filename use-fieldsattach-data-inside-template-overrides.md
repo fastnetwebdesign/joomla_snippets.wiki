@@ -4,9 +4,9 @@
 
 **Get FieldsAttach data**
 
-`$nameID = fieldattach::getValue($this->item->id, 10, false);`
+`$nameID = fieldattach::getValue($this->item->id, 10, false);
 
-`$telephoneID = fieldattach::getValue($this->item->id, 14, false)`;
+$telephoneID = fieldattach::getValue($this->item->id, 14, false)`;
 
 **Normal HTML**
 
