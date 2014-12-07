@@ -8,7 +8,7 @@ Macintosh HD ▸ Applications ▸ MAMP ▸ conf ▸ apache ▸ httpd.conf
 
 Around line 570, uncomment the following line:
 
-Include /Applications/MAMP/conf/apache/extra/httpd-vhosts.conf
+`Include /Applications/MAMP/conf/apache/extra/httpd-vhosts.conf`
 
 b) Add a new virtual host in the httpd-vhosts.conf file:
 
@@ -16,12 +16,12 @@ Macintosh HD ▸ Applications ▸ MAMP ▸ conf ▸ apache ▸ extra ▸ httpd-v
 
 Add the following:
 
-NameVirtualHost *:80
+`NameVirtualHost *:80`
 
-<VirtualHost *:80>
-   DocumentRoot "/Applications/MAMP/htdocs/your-site-name/httpdocs"
-   ServerName local.your-site-name.dev
-</VirtualHost>
+`<VirtualHost *:80>`
+   `DocumentRoot "/Applications/MAMP/htdocs/your-site-name/httpdocs"`
+   `ServerName local.your-site-name.dev`
+`</VirtualHost>`
 
 c) Your Mac’s hosts file
 
