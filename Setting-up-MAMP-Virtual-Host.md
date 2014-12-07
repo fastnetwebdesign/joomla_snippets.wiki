@@ -4,7 +4,7 @@ Give yourself a nice URL to connect to your local site, so do the following:
 
 a) Edit the following httpd.conf file to allow virtual hosts:
 
-Macintosh HD ▸ Applications ▸ MAMP ▸ conf ▸ apache ▸ httpd.conf
+_Macintosh HD ▸ Applications ▸ MAMP ▸ conf ▸ apache ▸ httpd.conf_
 
 Around line 570, uncomment the following line:
 
