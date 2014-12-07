@@ -34,11 +34,10 @@ You do not have to find & edit your Mac’s hosts file - instead, do the followi
 
 In MAMP Pro, you will see a tab called ‘Hosts’. Click this tab & do the following:
 
----> Click the + to add a new host
----> Give the new host a ‘Server Name’ - in this example, let’s just call it:
+i)   Click the + to add a new host
+ii)  Give the new host a ‘Server Name’ - in this example, let’s just call it:
      local.your-site-name.dev (the same as we did in the httpd-vhosts.conf file)
----> Browse to the document root and select the correct folder
-
+iii) Browse to the document root and select the correct folder
 
 **Restart Apache**
 Then you can browse the site at http://local.your-site-name.dev
