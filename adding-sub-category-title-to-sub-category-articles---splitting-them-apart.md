@@ -6,4 +6,4 @@
       echo "<h3>" . $subcat . "</h3>";
    endif;
    $psubcat = $subcat;
-?>
+?>```
