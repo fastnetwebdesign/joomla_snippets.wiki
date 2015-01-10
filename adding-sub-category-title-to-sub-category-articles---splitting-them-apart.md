@@ -1,5 +1,4 @@
-```<!-- adding sub-category title to sub-category articles - splitting them apart-->
-<?php 
+```<?php 
    $this->item = &$item;
    $subcat = $this->item->category_title;
    if ($subcat != $psubcat) :
