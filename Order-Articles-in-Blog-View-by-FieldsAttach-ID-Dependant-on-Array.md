@@ -1,10 +1,10 @@
 ```<?php 
 // Pull in and use FieldsAttach component helper file for getting extra fields id's
 JLoader::register('fieldattach', 'components/com_fieldsattach/helpers/fieldattach.php');
-?>```
+?>
 
 
-```<!-- order articles in blog view by fieldsattach id dependant on array -->
+<!-- order articles in blog view by fieldsattach id dependant on array -->
 <?php foreach ($this->intro_items as $key => &$item)
 {
 	$team = fieldattach::getValue($item->id, 1, false);
@@ -37,4 +37,4 @@ JLoader::register('fieldattach', 'components/com_fieldsattach/helpers/fieldattac
 			<?php endforeach; ?>
 		</div>
 	</div>
-<?php endif; ?>```
+<?php endif; ?>
