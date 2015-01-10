@@ -1,4 +1,4 @@
-<?php 
+```<?php 
 // Pull in and use FieldsAttach component helper file for getting extra fields id's
 JLoader::register('fieldattach', 'components/com_fieldsattach/helpers/fieldattach.php');
 ?>
@@ -37,4 +37,4 @@ JLoader::register('fieldattach', 'components/com_fieldsattach/helpers/fieldattac
 			<?php endforeach; ?>
 		</div>
 	</div>
-<?php endif; ?>
+<?php endif; ?>```
