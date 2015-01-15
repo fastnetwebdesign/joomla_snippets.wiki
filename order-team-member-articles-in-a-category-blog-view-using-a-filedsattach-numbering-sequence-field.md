@@ -1,6 +1,6 @@
 ```
 <?php
-// require helper file for extra fields
+// require helper file for FieldsAttch
 JLoader::register('fieldattach', 'components/com_fieldsattach/helpers/fieldattach.php');
 ?>
 
