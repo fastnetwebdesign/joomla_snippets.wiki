@@ -1,3 +1,4 @@
+```
 <?php
 // require helper file for extra fields
 JLoader::register('fieldattach', 'components/com_fieldsattach/helpers/fieldattach.php');
@@ -29,3 +30,4 @@ JLoader::register('fieldattach', 'components/com_fieldsattach/helpers/fieldattac
 			<?php endforeach; ?>
 		</div><!-- end items-leading -->
 	<?php endif; ?>
+```
