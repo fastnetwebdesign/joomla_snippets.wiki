@@ -1,4 +1,4 @@
-
+```
 <!-- links to open div's -->
 <div class="sort-filter">
   <div class="sort">
@@ -42,3 +42,4 @@ $(function ($) {
      });
 });
 </script>
+```
