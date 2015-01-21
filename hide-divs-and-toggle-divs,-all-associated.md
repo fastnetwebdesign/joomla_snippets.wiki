@@ -2,7 +2,7 @@
 $(function($) {
     // the div's we want to hide
     var contentContainers = $('.strapline-top,.container.inner,.gallery,.boxes');
-    // the divs we want to show when hiing the above divs
+    // the divs we want to show when hiding the above divs
     var toggleContainers = $('nav#menu, .search-wrapper, .mywinkworth-wrapper');
     // the class we want to toggle the icons on
     var toggleButtons = $('.navbar-toggle');
