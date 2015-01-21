@@ -21,7 +21,7 @@ $(function($) {
         toggleContainers.slideUp();
         // 2. Remove all the 'show' classes from the links
         toggleButtons.removeClass('show');
-        // 2. Check if we need to open one of them
+        // 3. Check if we need to open one of them
         if ( !currentState ) {
             // need to open a panel
             // first close the page content
