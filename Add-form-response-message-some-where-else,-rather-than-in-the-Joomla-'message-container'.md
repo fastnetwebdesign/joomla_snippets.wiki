@@ -7,18 +7,17 @@ Add to form:
 
 Add JavaScript:
 
-    // show the Joomla System Message somewhere else in the Page
-    // place inside the div with id="form-response"
-    function initSystemMessage () {
-       // If normal 1 form per page
-       // Get message html
-       var message = $('#system-message-container').html();
-       // remove message from page
-       $('#system-message-container').remove();
-       // Warp message in container for styling
-       $('#form-response').html(message);
-    }
-    // Init moving system message above the form head
-    if ( $('.form').length ) {
-       initSystemMessage();
+    // show the Joomla System Message somewhere else in the Page 
+    // and place it inside the div with id="form-response" 
+    function initSystemMessage () {   
+      // get the message html   
+      var message = $('#system-message-container').html();   
+      // remove the system message container from page   
+      $('#system-message-container').remove();   
+      // wrap the message in the new div container for styling   
+      $('#form-response').html(message); 
+    } 
+    // call the function and initiate moving the system message 
+    if ( $('.form').length ) {   
+      initSystemMessage(); 
     }
