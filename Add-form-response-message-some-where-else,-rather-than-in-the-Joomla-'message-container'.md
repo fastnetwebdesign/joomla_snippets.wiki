@@ -1,5 +1,4 @@
-``Add form response message some where else, rather than in the Joomla 'message container'.
-
+Add form response message some where else, rather than in the Joomla 'message container'.
 
 Add to form:
 
