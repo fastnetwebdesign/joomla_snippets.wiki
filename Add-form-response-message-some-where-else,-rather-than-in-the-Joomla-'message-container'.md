@@ -7,8 +7,8 @@ Add to form:
 
 Add JavaScript:
 
-    // To show the System Message from somewhere in the Page, ...
-    // ...  to the required place i.e. in the "form-response"
+    // show the Joomla System Message somewhere else in the Page
+    // place inside the div with id="form-response"
     function initSystemMessage () {
        // If normal 1 form per page
        // Get message html
