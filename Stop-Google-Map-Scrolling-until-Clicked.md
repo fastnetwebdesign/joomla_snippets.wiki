@@ -1,9 +1,9 @@
-    <div class="overlay map full-details" onClick="style.pointerEvents='none'"></div>
+    <div class="overlay map" onClick="style.pointerEvents='none'"></div>
     <div id="map" class="map-wrapper"></div>
 
     <style>
-    // add overlay on top of full details & search map to stop zooming when scrolling page
-    .overlay.map.full-details {
+    // add overlay on top of google map to stop zooming when scrolling page
+    .overlay.map {
 	 background:transparent;
 	 position:relative;
 	 width:100%;
