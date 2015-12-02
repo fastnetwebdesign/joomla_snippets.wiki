@@ -10,6 +10,6 @@
 	 height:300px; /* iframe/map height */
 	 top:300px;  /* iframe/map height */
 	 margin-top:-300px;  /* iframe/map height */
-	 z-index: 2;``
+	 z-index: 2;
     }
     </style>
