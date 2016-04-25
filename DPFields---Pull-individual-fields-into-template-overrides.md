@@ -1,21 +1,21 @@
 ```
 <?php
-$dpfields = array();
+$dpfields = array(); // grabbing dpfields
 foreach ($this->item->dpfields as $f) {
-	$dpfields[$f->alias] = $f;
+	$dpfields[$f->alias] = $f; // using field alias name
 }
-$testfield = $dpfields['testfield'];
-$firstname = $dpfields['firstname'];
+$testfield = $dpfields['testfield']; // [..] is the field alias name
+$firstname = $dpfields['firstname']; // [..] is the field alias name
 ?>
 
-<p>
-<?php if (!empty($testfield)) : ?>
- <?php echo $testfield->value; ?>
+<?php if (!empty($testfield)) : ?> // remove if no field value
+ <p>
+  <?php echo $testfield->value; ?> // field value
+ </p>
 <?php endif; ?>
-</p>
-<p>
-<?php if (!empty($firstname)) : ?>
- <?php echo $firstname->value; ?>
+<?php if (!empty($firstname)) : ?> // remove if no field value
+ <p>
+  <?php echo $firstname->value; ?> // dpfield field value
+ </p>
 <?php endif; ?>
-</p>
 ```
